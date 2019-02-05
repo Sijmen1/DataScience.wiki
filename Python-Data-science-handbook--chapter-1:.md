@@ -24,6 +24,7 @@ voorbeelden van toepassing
 >def blah()
 >
 >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; """geeft blah"""
+>
 >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; return blah
 >
 >blah? geeft dan je eigen aantekeningen terug dus(geeft blah)
