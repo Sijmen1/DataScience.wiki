@@ -92,7 +92,7 @@ Mediaan = 4;
 
 Voorspellen wat het verlies van volgend jaar is. een meetwaarde wijkt sterk af, dit is een uitschieter en moet mogelijk genegeerd worden. Soms is het van belang om uitschieters als nog mee te rekenen.
 
-##Modus
+## Modus
 
 Meest voorkomende waarden
 
