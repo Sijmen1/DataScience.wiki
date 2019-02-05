@@ -23,7 +23,7 @@ voorbeelden van toepassing
 >
 >def blah()
 >
->\t """geeft blah"""
+>    """geeft blah"""
 >
 >blah? geeft dan je eigen aantekeningen terug
 
