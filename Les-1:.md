@@ -1,55 +1,54 @@
 # Simpele Begrippen:
 
 > Gestructureerde data: data die al georganiseerd is. Dit zijn meestal files zoals XML of systemen als databases.
-
+>
 > Ongestructureerde data: Data die ongeorganiseerd is; denk hierbij aan Facebook of een blog.
-
+>
 > Data mining: data onderzoeken op zoek naar patronen.
-
+>
 > Proces monitoring: een proces over langere tijd in de gaten houden om te zorgen dat het blijft werken/verbeterd wordt.
-
+>
 > Beschrijvende statistiek: Verzamelen van populatie via kerngetallen
-
+>
 > Inductiefe statistiek: Voorspellingen aan de hand van beschrijvende statistiek.
-
+>
 > ___
 > OnderzoeksVraag: Wat wil je weten na het onderzoek
-
+>
 > Hypothese: een stelling waarbij je het eindresultaat probeert te voorspellen voordat het onderzoek start.
-
+>
 > Test: Hier beschrijf je hoe je gaat testen en hoe anderen jou resultaat kunnen reproduceren. Je voert vervolgens de test uit en schrijft de resultaten op in het onderzoek resultaat.
-
+>
 > Onderzoek resultaat: zie test.
-
+>
 > Rapport: een versimpelde versie van je resultaten voor algemene leesbaarheid.
-
-___
+>__
 > Gemiddelde: gemiddelde waarde in lijst van gegevens(gedetailleerde beschrijving onder)
-
+>
 > Mediaan: middelste waarde in een gesorteerde lijst van gegevens(gedetailleerde beschrijving onder)
-
+>
 > Modus: meest voorkomende waarde in lijst van gegevens (gedetailleerde beschrijving onder)
-
+>
 > ___
 > R: Data analyse programma
-
+>
 > Jupyter notebook: Data analyse programma, onderdeel van anaconda.
-
+>
 > SAS: Data analyse programma.
-
+>
 > ___
 > Kwalitatieve meetwaardes: Meetwaardes zonder directe numerieke waarde, een rood is bijvoorbeeld niet 2 blauw.
-
+>
 > Kwantitatieve meetwaardes: Meetwaardes met directe numerieke waarde.
-
+>
 > Hiërarchie: Pikorde 
-
+>
 > Nominale meetwaardes: kwalitatief, Compleet abstracte waarde(kleur/fruit/plantensoort)
-
+>
 > ordinale meetwaardes: kwalitatief, Abstracte waardes met hiërarchie(Opleidingsniveau/ Legerrank) 
-
+>
 > Discrete meetwaardes: kwantitatief, tel waardes, kunnen niet elk nummer zijn(aantal kinderen dat iemand heeft/ geldwaarde van goud in kilogram)
-
+>
 > Continue meetwaarde zit op een schaal en kan elke waarde hebben(gewicht in kilogram)
 
 
