@@ -1,48 +1,25 @@
-# Begrippen:
-
-Ipython= InterActive Python, jupyter is hier een voorbeeld van, dit geeft je de optie om code stap voor stap uit te voeren.
-
-___
 # Hoofdstuk 1
 
 [link](https://jakevdp.github.io/PythonDataScienceHandbook/01.01-help-and-documentation.html)
 
-## Waarom jupyter
-Omdat het documentatie en foutvermelding tientallen keren makkelijker maakt voor mensen die data analyse doen.
-## Ipython
+## Alle essentiële code met simpele uitleg:
+voor gedetailleerde info lees de link. Ik raad 100 procent aan om dat te doen aangezien de uitleg daar meer info heeft.
 
-Help functies in jupyter.
 
-Help functie: Help(_Python_function_) of _python_function_?
+> help(function) or function? --> geeft details over functie
 
-voorbeelden van toepassing
+> function?? --> geeft source code wanneer mogelijk
 
-> help(len)
->
->len?
->
-> l.insert?(geeft object method)
->
->def blah()
->
->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; """geeft blah"""
->
->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; return blah
->
->blah? geeft dan je eigen aantekeningen terug dus(geeft blah)
+Als je op tab drukt tijdens het typen
 
-len?? laat je de hele source code van je commando zien. Bij blah ?? zou het dus dit als resultaat teruggeven. 
+> le\<tab\> returns len/%less als suggesties
 
->blah??
->
->def blah()
->
->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; """geeft blah"""
->
->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; return blah
+>string.\<tab\> geeft alle suggesties voor wat je met het object kan doen
 
-Soms werkt dit niet omdat het blackbox is of in een andere taal wordt omgezet.
+> *Warning? geeft alle termen met warning terug van python.
 
-To see all available suggestion for an object: Object.\<tab\> als er nog maar een optie is dan autofilled hij: string.cou\<tab\> wordt string.count.
+>Str.*find*? geeft alle subopties met find terug
 
-Aangeraden is om de hele eerste pagina door te lezen voor alle shortcuts in detail
+Pagina 2 is voor een gedeelte toch echt om zelf te lezen.
+
+> control r + (reverse-i-search) --> doorzoek je eigen geschiedenis
