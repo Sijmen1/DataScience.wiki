@@ -11,6 +11,8 @@ ___
 Omdat het documentatie en foutvermelding tientallen keren makkelijker maakt voor mensen die data analyse doen.
 ## Ipython
 
+Help functies in jupyter.
+
 Help functie: Help(_Python_function_) of _python_function_?
 
 voorbeelden van toepassing
